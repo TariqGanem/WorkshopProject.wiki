@@ -1,10 +1,11 @@
 **Welcome to the WorkshopProject wiki, you can find all related documents (class diagram, usecases, etc.) for this project here.**
 
 **# Class Diagram:**
-![ClassDiagram](https://user-images.githubusercontent.com/62803614/167304748-67d629cd-2488-49a6-a21f-8a6f8f830192.png)
+![Uploading Class Diagram.png…]()
 
 **# System Architecture:**
-![SystemArchitecture](https://user-images.githubusercontent.com/62803614/167304769-103018ac-04a6-4ee8-83eb-8307385bdee5.png)
+![SystemArchitecture1](https://user-images.githubusercontent.com/59140250/167306466-264318e2-ee10-49be-a05c-dd7f36679843.png)
+
 
 **# Glossary:**
 [Glossary.docx](https://github.com/TariqGanem/WorkshopProject/files/8647338/Glossary.docx)
