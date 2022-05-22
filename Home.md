@@ -1,7 +1,7 @@
 **Welcome to the WorkshopProject wiki, you can find all related documents (class diagram, usecases, etc.) for this project here.**
 
 **# Class Diagram:**
-![Workshop-Class Diagram](https://user-images.githubusercontent.com/59140250/167306532-edec38f5-1f5f-41d9-8b9d-7c8fbbea482c.jpg)
+![ClassDiagram](https://user-images.githubusercontent.com/59140250/169684032-d94397a0-ac94-46d8-897c-98b11a9d8e72.jpg)
 
 
 **# System Architecture:**
