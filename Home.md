@@ -7,6 +7,10 @@
 **# System Architecture:**
 ![SystemArchitecture](https://user-images.githubusercontent.com/59140250/175139746-65546b75-b4bb-4594-99fd-70d20388f2fa.png)
 
+**# UI SPECS:**
+[UI-SPECS.docx](https://github.com/TariqGanem/WorkshopProject/files/8961569/UI-SPECS.docx)
+
+
 
 **# Glossary:**
 [Glossary.docx](https://github.com/TariqGanem/WorkshopProject/files/8647338/Glossary.docx)
