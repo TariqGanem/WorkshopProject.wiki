@@ -5,10 +5,12 @@
 
 
 **# System Architecture:**
-![SystemArchitecture](https://user-images.githubusercontent.com/59140250/175139746-65546b75-b4bb-4594-99fd-70d20388f2fa.png)
+![System rchitecture](https://user-images.githubusercontent.com/59140250/175285719-657c4394-53c5-4224-9305-6e644a627d07.png)
+
 
 **# UI SPECS:**
-[UI-SPECS.docx](https://github.com/TariqGanem/WorkshopProject/files/8961587/UI-SPECS.docx)
+[UI-SPECS (1).docx](https://github.com/TariqGanem/WorkshopProject/files/8966678/UI-SPECS.1.docx)
+
 
 **# Glossary:**
 [Glossary.docx](https://github.com/TariqGanem/WorkshopProject/files/8647338/Glossary.docx)
