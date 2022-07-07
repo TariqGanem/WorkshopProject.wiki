@@ -5,7 +5,7 @@
 
 
 **# System Architecture:**
-![System rchitecture](https://user-images.githubusercontent.com/59140250/175285719-657c4394-53c5-4224-9305-6e644a627d07.png)
+![Workshop-System Architecture drawio](https://user-images.githubusercontent.com/59140250/177706382-8cc56aa2-bf8e-488f-86fc-4cfca1e1880b.png)
 
 
 **# UI SPECS:**
